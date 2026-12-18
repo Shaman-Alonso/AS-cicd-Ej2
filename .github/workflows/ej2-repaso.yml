@@ -1,0 +1,19 @@
+name: ejercicio 2
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  nosepuesejercicio2:
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+    
+    steps:
+      - name: Seguridad máxima
+        uses: advanced-security/python-lint-code-scanning-action@v1
+        with:
+          linter: pylint
+        
